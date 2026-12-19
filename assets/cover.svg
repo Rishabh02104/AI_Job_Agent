@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="252" viewBox="0 0 1040 252" role="img" aria-label="AI Job Agent">
+<title>AI Job Agent</title>
+<defs>
+<linearGradient id="paper"><stop stop-color="#0b1221"/><stop offset="1" stop-color="#152438"/></linearGradient>
+<g id="lines" fill="none" stroke="#78e4aa" stroke-width="1"><path d="M525 0 C735 0 757 245 1070 245" opacity="0.22"/>
+<path d="M525 8 C735 8 757 238 1070 238" opacity="0.31"/>
+<path d="M525 16 C735 16 757 231 1070 231" opacity="0.40"/>
+<path d="M525 24 C735 24 757 224 1070 224" opacity="0.49"/>
+<path d="M525 32 C735 32 757 217 1070 217" opacity="0.59"/>
+<path d="M525 40 C735 40 757 210 1070 210" opacity="0.68"/>
+<path d="M525 48 C735 48 757 203 1070 203" opacity="0.22"/>
+<path d="M525 56 C735 56 757 196 1070 196" opacity="0.31"/>
+<path d="M525 64 C735 64 757 189 1070 189" opacity="0.40"/>
+<path d="M525 72 C735 72 757 182 1070 182" opacity="0.49"/>
+<path d="M525 80 C735 80 757 175 1070 175" opacity="0.59"/>
+<path d="M525 88 C735 88 757 168 1070 168" opacity="0.68"/>
+<path d="M525 96 C735 96 757 161 1070 161" opacity="0.22"/>
+<path d="M525 104 C735 104 757 154 1070 154" opacity="0.31"/>
+<path d="M525 112 C735 112 757 147 1070 147" opacity="0.40"/>
+<path d="M525 120 C735 120 757 140 1070 140" opacity="0.49"/>
+<path d="M525 128 C735 128 757 133 1070 133" opacity="0.59"/>
+<path d="M525 136 C735 136 757 126 1070 126" opacity="0.68"/>
+<path d="M525 144 C735 144 757 119 1070 119" opacity="0.22"/>
+<path d="M525 152 C735 152 757 112 1070 112" opacity="0.31"/>
+<path d="M525 160 C735 160 757 105 1070 105" opacity="0.40"/>
+<path d="M525 168 C735 168 757 98 1070 98" opacity="0.49"/>
+<path d="M525 176 C735 176 757 91 1070 91" opacity="0.59"/>
+<path d="M525 184 C735 184 757 84 1070 84" opacity="0.68"/>
+<path d="M525 192 C735 192 757 77 1070 77" opacity="0.22"/>
+<path d="M525 200 C735 200 757 70 1070 70" opacity="0.31"/>
+<path d="M525 208 C735 208 757 63 1070 63" opacity="0.40"/>
+<path d="M525 216 C735 216 757 56 1070 56" opacity="0.49"/>
+<path d="M525 224 C735 224 757 49 1070 49" opacity="0.59"/>
+<path d="M525 232 C735 232 757 42 1070 42" opacity="0.68"/>
+<path d="M525 240 C735 240 757 35 1070 35" opacity="0.22"/>
+<path d="M525 248 C735 248 757 28 1070 28" opacity="0.31"/>
+<path d="M525 256 C735 256 757 21 1070 21" opacity="0.40"/>
+<path d="M525 264 C735 264 757 14 1070 14" opacity="0.49"/>
+<path d="M525 272 C735 272 757 7 1070 7" opacity="0.59"/>
+<path d="M525 280 C735 280 757 0 1070 0" opacity="0.68"/></g>
+</defs>
+<rect width="1040" height="252" rx="16" fill="url(#paper)"/>
+<use href="#lines"/>
+<g stroke-dasharray="9 397" stroke-linecap="round"><use href="#lines"/><animate attributeName="stroke-dashoffset" from="406" to="0" dur="12s" repeatCount="indefinite"/></g>
+<g fill="#78e4aa" font-family="monospace" font-size="16">
+<path d="M48 49h34m-17 -17v34" stroke="#78e4aa" stroke-width="3"/>
+<text x="99" y="55">RISHABH02104   /   PROJECT 03</text>
+<text x="44" y="149" fill="#f6f9ff" font-family="Georgia,serif" font-size="69">AI Job Agent</text>
+<text x="48" y="202">SEMANTIC SEARCH   /   WORKFLOW AUTOMATION</text></g>
+</svg>
